@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validated Student Registration</title>
+</head>
+<body>
+
+    <header>
+        <h1>Student Registration Portal</h1>
+        <p>Validated Registration Form</p>
+    </header>
+
+    <nav>
+        <a href="#personal">Personal Details</a> |
+        <a href="#academic">Academic Details</a> |
+        <a href="#additional">Additional Information</a>
+    </nav>
+
+    <hr>
+
+    <main>
+        <form action="#" method="post">
+
+            <fieldset id="personal">
+                <legend>Personal Information</legend>
+
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname"
+                       required minlength="3" maxlength="40"
+                       pattern="[A-Za-z ]+"
+                       title="Enter letters and spaces only">
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password"
+                       required minlength="8" maxlength="20">
+                <br><br>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone"
+                       required pattern="[0-9]{10}"
+                       maxlength="10"
+                       title="Enter exactly 10 digits">
+                <br><br>
+
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age"
+                       required min="16" max="30">
+                <br><br>
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required>
+            </fieldset>
+
+            <br>
+
+            <fieldset id="academic">
+                <legend>Academic Information</legend>
+
+                <label for="course">Select Course:</label>
+                <select id="course" name="course" required>
+                    <option value="">-- Select Course --</option>
+                    <option value="cse">Computer Science Engineering</option>
+                    <option value="ece">Electronics Engineering</option>
+                    <option value="me">Mechanical Engineering</option>
+                    <option value="civil">Civil Engineering</option>
+                </select>
+
+                <br><br>
+
+                <label>Gender:</label>
+                <br>
+
+                <input type="radio" id="male" name="gender"
+                       value="male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender"
+                       value="female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender"
+                       value="other">
+                <label for="other">Other</label>
+            </fieldset>
+
+            <br>
+
+            <fieldset id="additional">
+                <legend>Additional Information</legend>
+
+                <label for="address">Address:</label>
+                <br>
+
+                <textarea id="address" name="address"
+                          rows="5" cols="40"
+                          required minlength="10"
+                          maxlength="200"></textarea>
+
+                <br><br>
+
+                <label for="document">Upload Document:</label>
+                <input type="file" id="document" name="document"
+                       accept=".pdf,.jpg,.png">
+            </fieldset>
+
+            <br>
+
+            <button type="submit">Submit Registration</button>
+            <button type="reset">Reset Form</button>
+
+        </form>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 Student Registration Portal</p>
+    </footer>
+
+</body>
+</html>
