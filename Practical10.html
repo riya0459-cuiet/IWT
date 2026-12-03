@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible College Website</title>
+</head>
+<body>
+
+    <header>
+        <h1>Chitkara University</h1>
+        <p>College Information Portal</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="#about">About</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+        <section id="about">
+            <h2>About the University</h2>
+            <img src="college.jpg"
+                 alt="Main academic building of the university"
+                 width="500">
+            <p>Explore academic programs and campus facilities.</p>
+        </section>
+
+        <section id="courses">
+            <h2>Courses</h2>
+            <ul>
+                <li>Computer Science Engineering</li>
+                <li>Mechanical Engineering</li>
+                <li>Electronics Engineering</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Us</h2>
+
+            <form action="#" method="post">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message"
+                          rows="4" required></textarea>
+                <br><br>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 College Portal</p>
+    </footer>
+
+</body>
+</html>
