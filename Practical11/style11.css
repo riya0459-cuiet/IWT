@@ -1,3 +1,5 @@
+
+/* Element selector */
 body {
     font-family: "Segoe UI", Arial, sans-serif;
     font-size: 16px;
@@ -7,6 +9,7 @@ body {
     margin: 0;
 }
 
+/* Element selector */
 header {
     background-color: #263f56;
     color: white;
@@ -14,17 +17,20 @@ header {
     padding: 30px;
 }
 
+/* Class selector */
 header p {
     color: #dce7ef;
     font-size: 18px;
 }
 
+/* Element selector */
 nav {
     background-color: #3d5d78;
     text-align: center;
     padding: 14px;
 }
 
+/* Descendant selector */
 nav a {
     color: white;
     text-decoration: none;
@@ -32,17 +38,20 @@ nav a {
     font-weight: 500;
 }
 
+/* Hover pseudo-class */
 nav a:hover {
     color: #c5dceb;
     text-decoration: underline;
 }
 
+/* Element selector */
 main {
     width: 85%;
     max-width: 1000px;
     margin: 30px auto;
 }
 
+/* Class selector */
 section {
     background-color: white;
     padding: 25px;
@@ -51,19 +60,23 @@ section {
     box-shadow: 0 3px 10px #dce2e8;
 }
 
+/* Element selector */
 h3 {
     color: #3d5d78;
     font-size: 20px;
 }
 
+/* Element selector */
 p {
     text-align: justify;
 }
 
+/* Element selector */
 li {
     margin-bottom: 8px;
 }
 
+/* Element selector */
 footer {
     background-color: #263f56;
     color: white;
