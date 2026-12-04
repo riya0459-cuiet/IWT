@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f3f5f7;
+    color: #263445;
+}
+
+/* Header */
+header {
+    background-color: #263f56;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Introduction */
+.intro {
+    text-align: center;
+    padding: 25px;
+}
+
+/* Flexbox container */
+.menu {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    padding: 25px;
+}
+
+/* Flex items */
+.food-card {
+    background-color: white;
+    width: 280px;
+    flex: 0 1 280px;
+    padding: 20px;
+    border: 1px solid #dce2e8;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 3px 10px #dce2e8;
+}
+
+/* Food image area */
+.food-image {
+    background-color: #eaf0f5;
+    font-size: 45px;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+/* Food title */
+.food-card h3 {
+    color: #315a7d;
+}
+
+/* Description */
+.food-card p {
+    color: #526171;
+    line-height: 1.5;
+}
+
+/* Price */
+.price {
+    display: block;
+    color: #263f56;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Footer */
+footer {
+    background-color: #263f56;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Flexbox on smaller screens */
+@media (max-width: 600px) {
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .food-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
