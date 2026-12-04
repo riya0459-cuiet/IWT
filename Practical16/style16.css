@@ -1,0 +1,120 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f2f5f8;
+    color: #263445;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #263f56;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Navigation */
+nav {
+    background-color: #3d5d78;
+    text-align: center;
+    padding: 14px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 18px;
+}
+
+/* Pseudo-class: hover */
+nav a:hover {
+    color: #c5dceb;
+    text-decoration: underline;
+}
+
+/* Pseudo-class: active */
+nav a:active {
+    color: #ffffff;
+}
+
+/* Main sections */
+section {
+    background-color: white;
+    width: 85%;
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px #dce2e8;
+}
+
+h2 {
+    color: #315a7d;
+}
+
+/* Pseudo-element: first letter */
+#about p::first-letter {
+    font-size: 28px;
+    font-weight: bold;
+    color: #315a7d;
+}
+
+/* Pseudo-class: first child */
+.skill-list li:first-child {
+    color: #315a7d;
+    font-weight: bold;
+}
+
+/* Pseudo-class: nth-child */
+.skill-list li:nth-child(even) {
+    background-color: #eaf2f8;
+}
+
+/* Pseudo-element: before */
+.skill-list li::before {
+    content: "✓ ";
+    color: #315a7d;
+    font-weight: bold;
+}
+
+/* Resource cards */
+.resource-card {
+    background-color: #f7f9fb;
+    padding: 18px;
+    margin: 15px 0;
+    border-left: 4px solid #315a7d;
+}
+
+/* Pseudo-element: after */
+.resource-card h3::after {
+    content: " ★";
+    color: #6b879e;
+}
+
+/* Pseudo-class: hover */
+.resource-card:hover {
+    background-color: #eaf2f8;
+}
+
+/* Link pseudo-class */
+.resource-card a:visited {
+    color: #6b5b7b;
+}
+
+/* Pseudo-element: after */
+footer p::after {
+    content: " | Keep Learning";
+    color: #c5dceb;
+}
+
+footer {
+    background-color: #263f56;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
