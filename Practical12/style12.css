@@ -1,0 +1,95 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f2f5f8;
+    color: #263445;
+    line-height: 1.6;
+    margin: 0;
+}
+
+header {
+    background-color: #263f56;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header p {
+    color: #dce7ef;
+}
+
+/* Element selector */
+nav {
+    background-color: #3d5d78;
+    text-align: center;
+    padding: 12px;
+}
+
+/* Descendant selector */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+}
+
+.profile {
+    background-color: white;
+    width: 80%;
+    max-width: 900px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px #dce2e8;
+}
+
+/* ID selector */
+#about {
+    border-left: 5px solid #315a7d;
+}
+
+/* Combined selector */
+.profile h2 {
+    color: #315a7d;
+    border-bottom: 1px solid #d5e1eb;
+    padding-bottom: 8px;
+}
+
+/* Attribute selector */
+[data-type="highlight"] {
+    background-color: #eaf2f8;
+    padding: 12px;
+    border-radius: 5px;
+}
+
+/* Class selector */
+.intro {
+    color: #467da3;
+    font-size: 18px;
+}
+
+/* Specificity demonstration */
+p {
+    color: #526171;
+}
+
+#about .intro {
+    color: #1d3e59;
+    font-weight: bold;
+}
+
+/* Inheritance demonstration */
+section {
+    font-size: 16px;
+}
+
+/* Element selector */
+h3 {
+    color: #3d5d78;
+}
+
+/* Element selector */
+footer {
+    background-color: #263f56;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
