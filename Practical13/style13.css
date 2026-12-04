@@ -1,0 +1,103 @@
+/* Universal selector */
+* {
+    box-sizing: border-box;
+}
+
+/* Element selector */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f2f5f8;
+    color: #263445;
+    margin: 0;
+}
+
+/* Header styling */
+header {
+    background-color: #263f56;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Main content */
+main {
+    text-align: center;
+    padding: 30px;
+}
+
+/* Product card */
+.product-card {
+    background-color: white;
+    width: 350px;
+    margin: 25px auto;
+    border: 1px solid #d5dee7;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px #dce2e8;
+}
+
+/* Product image area */
+.product-image {
+    background-color: #dce7ef;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #315a7d;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+/* Product information */
+.product-info {
+    padding: 22px;
+    text-align: left;
+}
+
+/* Product title */
+.product-info h3 {
+    color: #315a7d;
+    margin-top: 0;
+}
+
+/* Description */
+.description {
+    color: #526171;
+    line-height: 1.6;
+}
+
+/* Price */
+.price {
+    color: #263f56;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Product features */
+.features {
+    color: #697989;
+    font-size: 13px;
+}
+
+/* Button */
+button {
+    background-color: #315a7d;
+    color: white;
+    border: none;
+    padding: 11px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Hover effect */
+button:hover {
+    background-color: #263f56;
+}
+
+/* Footer */
+footer {
+    background-color: #263f56;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
