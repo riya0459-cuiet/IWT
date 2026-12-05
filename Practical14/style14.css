@@ -5,13 +5,13 @@
 body {
     margin: 0;
     font-family: "Segoe UI", Arial, sans-serif;
-    background-color: #f3f5f7;
-    color: #263445;
+    background-color: #f7f3f3;
+    color: #461503;
 }
 
 /* Header */
 header {
-    background-color: #263f56;
+    background-color: #740505;
     color: white;
     text-align: center;
     padding: 25px;
@@ -40,15 +40,15 @@ header {
     width: 280px;
     flex: 0 1 280px;
     padding: 20px;
-    border: 1px solid #dce2e8;
+    border: 1px solid #5c0303;
     border-radius: 8px;
     text-align: center;
-    box-shadow: 0 3px 10px #dce2e8;
+    box-shadow: 0 3px 10px #f49895;
 }
 
 /* Food image area */
 .food-image {
-    background-color: #eaf0f5;
+    background-color: #f9e0e0;
     font-size: 45px;
     padding: 20px;
     border-radius: 6px;
@@ -56,19 +56,19 @@ header {
 
 /* Food title */
 .food-card h3 {
-    color: #315a7d;
+    color: #a22604;
 }
 
 /* Description */
 .food-card p {
-    color: #526171;
+    color: #140101;
     line-height: 1.5;
 }
 
 /* Price */
 .price {
     display: block;
-    color: #263f56;
+    color: #d40a0a;
     font-size: 20px;
     font-weight: bold;
     margin-top: 15px;
@@ -76,7 +76,7 @@ header {
 
 /* Footer */
 footer {
-    background-color: #263f56;
+    background-color: #460404;
     color: white;
     text-align: center;
     padding: 15px;
