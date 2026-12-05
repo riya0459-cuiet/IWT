@@ -1,102 +1,81 @@
-/* Universal selector */
+/* Black and Grey Product Card Theme */
+
 * {
     box-sizing: border-box;
 }
 
-/* Element selector */
 body {
-    font-family: "Segoe UI", Arial, sans-serif;
-    background-color: #f2f5f8;
-    color: #263445;
     margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    color: #333333;
 }
 
-/* Header styling */
 header {
-    background-color: #263f56;
+    background-color: #222222;
     color: white;
-    text-align: center;
-    padding: 25px;
-}
-
-/* Main content */
-main {
     text-align: center;
     padding: 30px;
 }
 
-/* Product card */
-.product-card {
-    background-color: white;
-    width: 350px;
-    margin: 25px auto;
-    border: 1px solid #d5dee7;
-    border-radius: 10px;
-    overflow: hidden;
-    box-shadow: 0 4px 12px #dce2e8;
-}
-
-/* Product image area */
-.product-image {
-    background-color: #dce7ef;
-    height: 180px;
+main {
     display: flex;
-    align-items: center;
     justify-content: center;
-    color: #315a7d;
-    font-size: 20px;
-    font-weight: 600;
+    padding: 40px 20px;
 }
 
-/* Product information */
-.product-info {
-    padding: 22px;
-    text-align: left;
+.product-card {
+    width: 320px;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 12px;
+    padding: 25px;
+    margin: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
 }
 
-/* Product title */
-.product-info h3 {
-    color: #315a7d;
-    margin-top: 0;
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    background-color: #dddddd;
 }
 
-/* Description */
-.description {
-    color: #526171;
+.product-card h2 {
+    color: #222222;
+    margin-top: 20px;
+}
+
+.product-card p {
+    color: #666666;
     line-height: 1.6;
 }
 
-/* Price */
 .price {
-    color: #263f56;
-    font-size: 24px;
+    font-size: 22px;
     font-weight: bold;
+    color: #333333;
+    margin: 15px 0;
 }
 
-/* Product features */
-.features {
-    color: #697989;
-    font-size: 13px;
-}
-
-/* Button */
 button {
-    background-color: #315a7d;
+    width: 100%;
+    padding: 12px;
+    background-color: #333333;
     color: white;
     border: none;
-    padding: 11px 18px;
-    border-radius: 5px;
+    border-radius: 6px;
     cursor: pointer;
+    transition: background-color 0.3s;
 }
 
-/* Hover effect */
 button:hover {
-    background-color: #263f56;
+    background-color: #666666;
 }
 
-/* Footer */
 footer {
-    background-color: #263f56;
+    background-color: #222222;
     color: white;
     text-align: center;
     padding: 15px;
