@@ -1,0 +1,46 @@
+/* General styling */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f2f5f8;
+    color: #263445;
+    line-height: 1.6;
+}
+
+/* Section headings */
+.section-title {
+    color: #315a7d;
+    border-bottom: 2px solid #d5e1eb;
+    padding-bottom: 10px;
+}
+
+/* Technology cards */
+.tech-card {
+    background-color: white;
+    border: 1px solid #dce2e8;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px #dce2e8;
+    transition: transform 0.3s ease;
+}
+
+/* Hover effect */
+.tech-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Card headings */
+.tech-card h3 {
+    color: #315a7d;
+    font-size: 21px;
+}
+
+/* Resource boxes */
+.resource-box {
+    background-color: #eaf2f8;
+    border-left: 4px solid #315a7d;
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+}
