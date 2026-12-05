@@ -1,0 +1,75 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f2f5f8;
+    color: #263445;
+    line-height: 1.6;
+}
+
+/* Navbar */
+.portal-navbar {
+    background-color: #263f56;
+}
+
+.navbar .nav-link:hover {
+    color: #c5dceb;
+}
+
+/* Welcome section */
+.welcome-section {
+    background-color: #3d5d78;
+    color: white;
+    padding: 55px 20px;
+    text-align: center;
+}
+
+/* Section headings */
+.section-title {
+    color: #315a7d;
+    border-bottom: 2px solid #d5e1eb;
+    padding-bottom: 10px;
+}
+
+/* Dashboard cards */
+.portal-card {
+    border: 1px solid #dce2e8;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px #dce2e8;
+    transition: transform 0.3s ease;
+}
+
+.portal-card:hover {
+    transform: translateY(-5px);
+}
+
+.portal-card .card-title {
+    color: #315a7d;
+    font-size: 21px;
+}
+
+/* Content sections */
+.portal-section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px #dce2e8;
+}
+
+/* Campus service boxes */
+.service-box {
+    background-color: #eaf2f8;
+    border-left: 4px solid #315a7d;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.service-box h3 {
+    color: #315a7d;
+    font-size: 20px;
+}
+
+/* Footer */
+.portal-footer {
+    background-color: #263f56;
+    color: white;
+    margin-top: 40px;
+}
