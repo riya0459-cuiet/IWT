@@ -4,125 +4,122 @@
 
 body {
     margin: 0;
-    font-family: "Segoe UI", Arial, sans-serif;
-    background-color: #f2f5f8;
-    color: #263445;
-    line-height: 1.6;
+    font-family: Arial, sans-serif;
+    background-color: #fff7fa;
+    color: #49343f;
 }
 
-/* Header */
 header {
-    background-color: #263f56;
-    color: white;
+    background-color: #f3c6d8;
+    color: #542c40;
     text-align: center;
-    padding: 25px;
+    padding: 30px;
 }
 
-/* Main sections */
-section {
-    background-color: white;
-    width: 85%;
-    max-width: 950px;
-    margin: 25px auto;
-    padding: 25px;
-    border-radius: 8px;
-    box-shadow: 0 3px 10px #dce2e8;
+main {
+    padding: 30px 5%;
 }
 
 h2 {
-    color: #315a7d;
+    text-align: center;
+    color: #a34f75;
+    margin-bottom: 30px;
 }
 
-/* Transform examples */
-.transform-container {
+.container {
     display: flex;
     flex-wrap: wrap;
-    gap: 35px;
-    padding: 30px;
     justify-content: center;
+    gap: 30px;
 }
 
-.transform-box {
-    background-color: #315a7d;
-    color: white;
-    width: 110px;
-    height: 80px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    border-radius: 6px;
+.card {
+    background-color: #ffffff;
+    width: 220px;
+    min-height: 160px;
+    padding: 20px;
+    text-align: center;
+    border: 2px solid #e8a9c3;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(163, 79, 117, 0.12);
+
+    transition: transform 0.5s ease;
 }
 
-/* Translate */
-.translate {
-    transform: translate(10px, 10px);
+.translate:hover {
+    transform: translate(20px, -15px);
 }
 
-/* Rotate */
-.rotate {
-    transform: rotate(10deg);
+.rotate:hover {
+    transform: rotate(15deg);
 }
 
-/* Scale */
-.scale {
+.scale:hover {
     transform: scale(1.1);
 }
 
-/* Skew */
-.skew {
-    transform: skew(-10deg);
+.skew:hover {
+    transform: skew(10deg, 5deg);
 }
 
-/* Transition example */
-.transition-card {
-    background-color: #eaf2f8;
-    border: 1px solid #cbd9e5;
-    padding: 25px;
+.rotate {
+    transform-origin: center;
+}
+
+.transition-btn {
+    display: block;
+    margin: auto;
+    padding: 15px 30px;
+    background-color: #d98bab;
+    color: white;
+    border: none;
     border-radius: 8px;
-    transition: transform 0.4s ease,
-                background-color 0.4s ease,
-                box-shadow 0.4s ease;
+    cursor: pointer;
+
+    transition: background-color 0.4s,
+                transform 0.4s;
 }
 
-/* Hover transition */
-.transition-card:hover {
-    transform: translateY(-8px);
-    background-color: #dce7ef;
-    box-shadow: 0 8px 18px #cbd5df;
+.transition-btn:hover {
+    background-color: #b96589;
+    transform: translateY(-5px) scale(1.05);
 }
 
-/* Animation area */
-.animation-area {
-    background-color: #eaf0f5;
-    height: 120px;
-    padding: 20px;
-    border-radius: 6px;
-}
-
-/* Animated element */
 .animated-box {
-    width: 70px;
-    height: 70px;
-    background-color: #315a7d;
-    border-radius: 8px;
+    width: 180px;
+    padding: 20px;
+    margin: 30px auto;
+    background-color: #e8a9c3;
+    color: #542c40;
+    text-align: center;
+    border-radius: 10px;
+
     animation: moveBox 3s ease-in-out infinite alternate;
 }
 
-/* Keyframes */
 @keyframes moveBox {
     from {
-        transform: translateX(0) rotate(0deg);
+        transform: translateX(-50px) rotate(-5deg);
     }
 
     to {
-        transform: translateX(700px) rotate(180deg);
+        transform: translateX(50px) rotate(5deg);
     }
 }
 
-/* Footer */
 footer {
-    background-color: #263f56;
-    color: white;
+    background-color: #f3c6d8;
+    color: #542c40;
     text-align: center;
     padding: 15px;
+}
+
+@media (max-width: 600px) {
+    .card {
+        width: 100%;
+    }
+
+    .animated-box {
+        animation: none;
+    }
 }
