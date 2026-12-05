@@ -1,86 +1,85 @@
+/* Black and Grey Theme */
 
-/* Element selector */
+* {
+    box-sizing: border-box;
+}
+
 body {
-    font-family: "Segoe UI", Arial, sans-serif;
-    font-size: 16px;
-    line-height: 1.7;
-    color: #263445;
-    background-color: #f2f5f8;
     margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    color: #333333;
 }
 
-/* Element selector */
 header {
-    background-color: #263f56;
-    color: white;
+    background-color: #222222;
+    color: #ffffff;
     text-align: center;
-    padding: 30px;
+    padding: 35px;
 }
 
-/* Class selector */
-header p {
-    color: #dce7ef;
-    font-size: 18px;
+header h1 {
+    margin: 0;
+    font-size: 32px;
 }
 
-/* Element selector */
 nav {
-    background-color: #3d5d78;
-    text-align: center;
-    padding: 14px;
-}
-
-/* Descendant selector */
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 0 18px;
-    font-weight: 500;
-}
-
-/* Hover pseudo-class */
-nav a:hover {
-    color: #c5dceb;
-    text-decoration: underline;
-}
-
-/* Element selector */
-main {
-    width: 85%;
-    max-width: 1000px;
-    margin: 30px auto;
-}
-
-/* Class selector */
-section {
-    background-color: white;
-    padding: 25px;
-    margin-bottom: 25px;
-    border-radius: 8px;
-    box-shadow: 0 3px 10px #dce2e8;
-}
-
-/* Element selector */
-h3 {
-    color: #3d5d78;
-    font-size: 20px;
-}
-
-/* Element selector */
-p {
-    text-align: justify;
-}
-
-/* Element selector */
-li {
-    margin-bottom: 8px;
-}
-
-/* Element selector */
-footer {
-    background-color: #263f56;
-    color: white;
+    background-color: #444444;
     text-align: center;
     padding: 15px;
-    font-size: 14px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 18px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #bbbbbb;
+}
+
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #222222;
+    border-bottom: 2px solid #999999;
+    padding-bottom: 10px;
+}
+
+p {
+    line-height: 1.7;
+}
+
+button {
+    background-color: #333333;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #666666;
+}
+
+footer {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 18px;
 }
