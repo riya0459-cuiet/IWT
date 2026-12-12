@@ -1,124 +1,45 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Registration Portal</title>
+    <title>Student Registration Form</title>
 </head>
 <body>
-
-    <header>
-        <h1>Student Registration Portal</h1>
-        <p>Chitkara University</p>
-    </header>
-
-    <nav>
-        <a href="#personal">Personal Details</a> |
-        <a href="#academic">Academic Details</a> |
-        <a href="#additional">Additional Information</a>
-    </nav>
-
-    <hr>
-
-    <main>
-        <form action="#" method="post">
-
-            <fieldset id="personal">
-                <legend>Personal Information</legend>
-
-                <label for="fullname">Full Name:</label>
-                <input type="text" id="fullname" name="fullname">
-                <br><br>
-
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email">
-                <br><br>
-
-                <label for="password">Password:</label>
-                <input type="password" id="password" name="password">
-                <br><br>
-
-                <label for="phone">Phone Number:</label>
-                <input type="tel" id="phone" name="phone">
-                <br><br>
-
-                <label for="dob">Date of Birth:</label>
-                <input type="date" id="dob" name="dob">
-            </fieldset>
-
-            <br>
-
-            <fieldset id="academic">
-                <legend>Academic Information</legend>
-
-                <label for="course">Select Course:</label>
-                <select id="course" name="course">
-                    <option value="">-- Select Course --</option>
-                    <option value="cse">Computer Science Engineering</option>
-                    <option value="ece">Electronics Engineering</option>
-                    <option value="me">Mechanical Engineering</option>
-                    <option value="civil">Civil Engineering</option>
-                </select>
-
-                <br><br>
-
-                <label>Gender:</label>
-                <br>
-
-                <input type="radio" id="male" name="gender" value="male">
-                <label for="male">Male</label>
-
-                <input type="radio" id="female" name="gender" value="female">
-                <label for="female">Female</label>
-
-                <input type="radio" id="other" name="gender" value="other">
-                <label for="other">Other</label>
-
-                <br><br>
-
-                <label>Areas of Interest:</label>
-                <br>
-
-                <input type="checkbox" id="ai" name="interest" value="ai">
-                <label for="ai">Artificial Intelligence</label>
-                <br>
-
-                <input type="checkbox" id="web" name="interest" value="web">
-                <label for="web">Web Development</label>
-                <br>
-
-                <input type="checkbox" id="cyber" name="interest" value="cyber">
-                <label for="cyber">Cybersecurity</label>
-            </fieldset>
-
-            <br>
-
-            <fieldset id="additional">
-                <legend>Additional Information</legend>
-
-                <label for="address">Address:</label>
-                <br>
-                <textarea id="address" name="address"
-                          rows="5" cols="40"></textarea>
-
-                <br><br>
-
-                <label for="document">Upload Document:</label>
-                <input type="file" id="document" name="document">
-            </fieldset>
-
-            <br>
-
-            <button type="submit">Register</button>
-            <button type="reset">Reset Form</button>
-
-        </form>
-    </main>
-
-    <footer>
-        <hr>
-        <p>&copy; 2026 Student Registration Portal</p>
-    </footer>
-
+    <h1>Student Registration Form</h1>
+    <form>
+        <label>Full Name:</label>
+        <input type="text" name="name">
+        <br><br>
+        <label>Email:</label>
+        <input type="email" name="email">
+        <br><br>
+        <label>Password:</label>
+        <input type="password" name="password">
+        <br><br>
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <br><br>
+        <label>Hobbies:</label>
+        <input type="checkbox" name="hobby" value="Reading">
+        Reading
+        <input type="checkbox" name="hobby" value="Sports">
+        Sports
+        <input type="checkbox" name="hobby" value="Music">
+        Music
+        <br><br>
+        <label>Course:</label>
+        <select name="course">
+            <option>B.Tech CSE</option>
+            <option>B.Tech ECE</option>
+            <option>BCA</option>
+            <option>MCA</option>
+        </select>
+        <br><br>
+        <label>Address:</label>
+        <textarea rows="4" cols="30"></textarea>
+        <br><br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
 </body>
 </html>
